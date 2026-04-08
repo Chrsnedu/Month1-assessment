@@ -1,0 +1,7 @@
+region           = "us-east-1"
+public_key_path  = "~/.ssh/id_rsa.pub"
+my_ip            = "1.2.3.4/32"
+web_user_pass    = "ChangeMe123!"
+db_user_pass     = "SecretPass456!"
+profile          = "default"
+shared_credentials_files = ["~/.aws/credentials"]
